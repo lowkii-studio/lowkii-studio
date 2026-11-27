@@ -12,4 +12,4 @@ KI hilft mir beim Bauen. Die Idee, das Gefühl und die Frage „Ist das schon gu
 
 Schau dich gern um. Und wenn dir etwas fehlt oder hakt, schreib mir ein Issue.
 
-[Impressum](https://github.com/lowkii-studio/popsofa/blob/main/IMPRESSUM.md)
+[Instagram](https://www.instagram.com/lowkii.studio/) · [YouTube](https://www.youtube.com/@lowkii.studio) · [Impressum](https://github.com/lowkii-studio/popsofa/blob/main/IMPRESSUM.md)
