@@ -1,4 +1,4 @@
-# Hey, hier ist lowkii studios 👋
+# Hey, hier ist lowkii studio 👋
 
 Ein Ein-Personen-Studio zwischen den Medien. Ich baue mal fürs Web, mal Exponate zum Anfassen, mal mit Licht und Klang im Raum, mal Hardware, die mit Software spricht.
 
